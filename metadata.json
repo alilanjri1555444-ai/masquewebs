@@ -1,0 +1,8 @@
+{
+  "name": "Más que webs",
+  "description": "Agencia de diseño web premium especializada en alta conversión y estética minimalista.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
